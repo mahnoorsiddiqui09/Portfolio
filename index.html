@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mahnoor Siddiqui — IT Student & Flutter/Python Developer</title>
+    <meta name="description" content="Portfolio of Mahnoor Siddiqui, IT student building with Flutter and Python." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <nav class="nav">
+        <div class="wrap">
+            <div class="nav-logo"><span class="dot">●</span>&nbsp;mahnoor<span
+                    style="color:var(--text-faint)">.dev</span></div>
+            <ul class="nav-links">
+                <li><a href="#about">about</a></li>
+                <li><a href="#skills">skills</a></li>
+                <li><a href="#projects">projects</a></li>
+                <li><a href="#contact">contact</a></li>
+            </ul>
+            <button class="nav-cv-btn" id="nav-cv-btn">Download CV</button>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">☰</button>
+        </div>
+    </nav>
+
+    <!-- ============ HERO ============ -->
+    <header class="hero" id="home">
+        <img src="images/Spiral.png" alt="" class="hero-spiral" />
+        <div class="wrap">
+            <div class="hero-text">
+                <div class="hero-kicker"><span class="pulse"></span> AVAILABLE FOR INTERNSHIPS &amp; JUNIOR ROLES</div>
+                <h1>Building things in <span>Flutter</span> &amp; Python, one project at a time.</h1>
+                <p class="hero-sub">I'm Mahnoor Siddiqui, a 7th-semester IT student from Karachi. I turn ideas into
+                    mobile apps and small desktop tools — from a medicine reminder built on Flutter &amp; Firebase, to
+                    Python scripts that quietly help people.</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">View Projects →</a>
+                    <button class="btn btn-ghost" id="download-cv-btn">
+                        <span class="btn-fill"></span>
+                        <span class="btn-label">
+                            <svg id="cv-icon" width="15" height="15" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 19h16" />
+                            </svg>
+                            <span id="cv-btn-text">Download Resume</span>
+                        </span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="hero-terminal">
+                <div class="term-bar">
+                    <span class="term-dot r"></span><span class="term-dot y"></span><span class="term-dot g"></span>
+                    <span class="term-title">mahnoor@portfolio — zsh</span>
+                </div>
+                <div class="term-body">
+                    <div class="term-line"><span class="prompt">$</span>whoami</div>
+                    <div class="term-out">Mahnoor Siddiqui</div>
+                    <div class="term-line"><span class="prompt">$</span>cat stack.txt</div>
+                    <div class="term-out">Flutter · Dart · Python · MySQL · C/C++ · Java</div>
+                    <div class="term-line"><span class="prompt">$</span><span id="typed-line"></span><span
+                            class="term-cursor"></span></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about">
+        <div class="wrap about-grid">
+            <div class="reveal">
+                <div class="about-photo-frame">
+                    <img src="images/profile.png" alt="Portrait of Mahnoor Siddiqui" />
+                </div>
+                <div class="chip-row">
+                    <span class="chip">📍 Karachi, Pakistan</span>
+                    <span class="chip">🎓 7th Semester</span>
+                </div>
+            </div>
+            <div class="about-text reveal">
+                <div class="eyebrow">ABOUT</div>
+                <h2 class="section-title">A student developer who likes shipping small, useful things.</h2>
+                <p>I'm currently pursuing a <strong>BS in Information Technology</strong> at Sindh Madarssatul Islam
+                    University. My work sits at the intersection of <strong>mobile app development with Flutter</strong>
+                    and <strong>practical Python tooling</strong> — I enjoy taking a real annoyance and building a small
+                    app that fixes it.</p>
+                <p>Outside of coursework, I've spent time teaching core subjects to middle-schoolers, which sharpened
+                    how I explain things — including my own code.</p>
+
+                <div class="experience-card">
+                    <div class="role">Teaching Experience</div>
+                    <div class="org">Children Model Academy</div>
+                    <div class="date">2022 – 2023</div>
+                    <p>Taught students of Class 7 to 9, helping them strengthen their understanding of core subjects
+                        through clear explanations and regular practice.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" style="background:var(--bg-alt)">
+        <div class="wrap">
+            <div class="eyebrow reveal">SKILLS</div>
+            <h2 class="section-title reveal">What I build with.</h2>
+            <div class="skills-grid">
+                <div class="skill-card reveal">
+                    <span class="tag">MOBILE</span>
+                    <h3>Flutter Development</h3>
+                    <div class="skill-tags"><span>Dart</span><span>Flutter</span><span>Firebase</span><span>Cloud
+                            Firestore</span></div>
+                </div>
+                <div class="skill-card python reveal">
+                    <span class="tag">SCRIPTING &amp; TOOLS</span>
+                    <h3>Python Programming</h3>
+                    <div class="skill-tags">
+                        <span>Python</span><span>Tkinter</span><span>Speedtest</span><span>Plyer</span></div>
+                </div>
+                <div class="skill-card reveal">
+                    <span class="tag">FOUNDATIONS</span>
+                    <h3>Languages &amp; Data</h3>
+                    <div class="skill-tags"><span>C</span><span>C++</span><span>Java</span><span>MySQL</span></div>
+                </div>
+                <div class="skill-card reveal">
+                    <span class="tag">WEB</span>
+                    <h3>Basic Web Development</h3>
+                    <div class="skill-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                </div>
+                <div class="skill-card reveal">
+                    <span class="tag">COLLABORATION</span>
+                    <h3>Working with others</h3>
+                    <div class="skill-tags"><span>Problem Solving</span><span>Communication</span><span>Team
+                            Collaboration</span></div>
+                </div>
+                <div class="skill-card reveal">
+                    <span class="tag">LANGUAGES</span>
+                    <h3>Spoken Languages</h3>
+                    <div class="skill-tags"><span>English</span><span>Urdu</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects">
+        <div class="wrap">
+            <div class="eyebrow reveal">PROJECTS</div>
+            <h2 class="section-title reveal">Shown the way they actually run.</h2>
+            <p class="projects-intro reveal">Flutter apps live on a phone, so that's how they're framed here. Python
+                projects run in a window on a desktop — so that's their frame too.</p>
+
+            <!-- PROJECT 1 — Medicine Reminder (Flutter, phone frame, 7 images) -->
+            <div class="project-block reveal">
+                <div class="project-visual">
+                    <div class="phone-frame">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen" data-carousel data-count="7">
+                            <div class="slide-track">
+                                <img src="images/med1.png" alt="Medicine Reminder screen 1" />
+                                <img src="images/med2.png" alt="Medicine Reminder screen 2" />
+                                <img src="images/med3.png" alt="Medicine Reminder screen 3" />
+                                <img src="images/med4.png" alt="Medicine Reminder screen 4" />
+                                <img src="images/med5.png" alt="Medicine Reminder screen 5" />
+                                <img src="images/med6.png" alt="Medicine Reminder screen 6" />
+                                <img src="images/med7.png" alt="Medicine Reminder screen 7" />
+                            </div>
+                            <button class="slide-nav prev" aria-label="Previous screen">‹</button>
+                            <button class="slide-nav next" aria-label="Next screen">›</button>
+                            <div class="slide-dots"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <span class="platform-tag flutter">📱 FLUTTER APP</span>
+                    <h3>Medicine Reminder Application</h3>
+                    <p>Helps users manage medications, schedule doses, and track medicine history. Data is stored
+                        securely with Firebase Authentication and Cloud Firestore, so the schedule is never lost.</p>
+                    <div class="stack-row"><span>Flutter</span><span>Dart</span><span>Firebase Auth</span><span>Cloud
+                            Firestore</span></div>
+                </div>
+            </div>
+
+            <!-- PROJECT 2 — Internet Speed Calculator (Python, window frame, 2 images) -->
+            <div class="project-block reverse reveal">
+                <div class="project-visual">
+                    <div class="window-frame">
+                        <div class="window-bar">
+                            <span class="term-dot r"></span><span class="term-dot y"></span><span
+                                class="term-dot g"></span>
+                            <span class="term-title">internet_speed.py — running</span>
+                        </div>
+                        <div class="window-body" data-carousel data-count="2">
+                            <div class="slide-track">
+                                <img src="images/InternetSpeed1.png" alt="Internet Speed Calculator screen 1" />
+                                <img src="images/InternetSpeed2.png" alt="Internet Speed Calculator screen 2" />
+                            </div>
+                            <button class="slide-nav prev" aria-label="Previous screen">‹</button>
+                            <button class="slide-nav next" aria-label="Next screen">›</button>
+                            <div class="slide-dots"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <span class="platform-tag python">🐍 PYTHON SCRIPT</span>
+                    <h3>Internet Speed Calculator</h3>
+                    <p>A Tkinter desktop app that measures download and upload speed using the Speedtest module, and
+                        displays the results in a clean, no-nonsense GUI.</p>
+                    <div class="stack-row"><span>Python</span><span>Tkinter</span><span>Speedtest</span></div>
+                </div>
+            </div>
+
+            <!-- PROJECT 3 — Tic Tac Toe (Python, window frame, 3 images) -->
+            <div class="project-block reveal">
+                <div class="project-visual">
+                    <div class="window-frame">
+                        <div class="window-bar">
+                            <span class="term-dot r"></span><span class="term-dot y"></span><span
+                                class="term-dot g"></span>
+                            <span class="term-title">tic_tac_toe.py — running</span>
+                        </div>
+                        <div class="window-body" data-carousel data-count="3">
+                            <div class="slide-track">
+                                <img src="images/tictactoe1.png" alt="Tic Tac Toe screen 1" />
+                                <img src="images/tictactoe2.png" alt="Tic Tac Toe screen 2" />
+                                <img src="images/tictactoe3.png" alt="Tic Tac Toe screen 3" />
+                            </div>
+                            <button class="slide-nav prev" aria-label="Previous screen">‹</button>
+                            <button class="slide-nav next" aria-label="Next screen">›</button>
+                            <div class="slide-dots"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <span class="platform-tag python">🐍 PYTHON GAME</span>
+                    <h3>Tic Tac Toe</h3>
+                    <p>A two-player Tic Tac Toe game built as a desktop GUI, with simple turn logic, win detection, and
+                        a restart option once the board fills up.</p>
+                    <div class="stack-row"><span>Python</span><span>Tkinter</span><span>Game Logic</span></div>
+                </div>
+            </div>
+
+            <!-- PROJECT 4 — Flutter To-Do App (Flutter, phone frame, mock UI) -->
+            <div class="project-block reverse reveal">
+                <div class="project-visual">
+                    <div class="phone-frame">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen">
+                            <div class="mock-todo">
+                                <div class="mt-head">Today</div>
+                                <div class="mt-item done"><span class="mt-check done"></span><span>Review Firestore
+                                        rules</span></div>
+                                <div class="mt-item done"><span class="mt-check done"></span><span>Sketch onboarding
+                                        UI</span></div>
+                                <div class="mt-item"><span class="mt-check"></span><span>Write unit tests</span></div>
+                                <div class="mt-item"><span class="mt-check"></span><span>Submit assignment</span></div>
+                                <div class="mt-fab">+</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <span class="platform-tag flutter">📱 FLUTTER APP</span>
+                    <h3>Flutter To-Do App</h3>
+                    <p>A cross-platform task manager with adding, editing, deleting, and completing tasks — built with a
+                        clean, responsive UI that works equally well on Android and iOS.</p>
+                    <div class="stack-row"><span>Flutter</span><span>Dart</span><span>Responsive UI</span></div>
+                </div>
+            </div>
+
+            <!-- PROJECT 5 — Desktop Notification (Python, live toast demo) -->
+            <div class="project-block reveal">
+                <div class="project-visual">
+                    <div class="desktop-mock" id="notif-demo">
+                        <div class="dm-bar">rest_reminder.py</div>
+                        <div class="toast" id="notif-toast">
+                            <div class="toast-title">⏰ Time for a break</div>
+                            <div class="toast-body">Stretch, look away from the screen, and relax for a moment.</div>
+                        </div>
+                        <div class="dm-caption">A new reminder like this pops up every few seconds while the script
+                            runs.</div>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <span class="platform-tag python">🐍 PYTHON SCRIPT</span>
+                    <h3>Desktop Notification</h3>
+                    <p>A background script using the Plyer library that gently nudges the user to rest and relax with a
+                        desktop reminder — the toast on the left replays that behaviour live.</p>
+                    <div class="stack-row"><span>Python</span><span>Plyer</span><span>Background Script</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER / CONTACT ============ -->
+    <footer class="footer" id="contact">
+        <div class="wrap">
+            <div class="footer-inner" style="padding-top:70px;">
+                <div class="reveal">
+                    <div class="eyebrow">CONTACT</div>
+                    <h2>Let's build something together.</h2>
+                    <p class="lead">Open to internships and junior developer roles in Flutter or Python. Feel free to
+                        reach out, or grab a copy of my resume.</p>
+                    <button class="btn btn-primary" id="download-cv-btn-2">
+                        <span class="btn-fill"></span>
+                        <span class="btn-label">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 19h16" />
+                            </svg>
+                            <span class="cv-btn-text-2">Download Resume</span>
+                        </span>
+                    </button>
+                </div>
+                <div class="contact-list reveal">
+                    <a href="mailto:mahnoorsiddiqui096@gmail.com"><span class="ic">✉</span>
+                        mahnoorsiddiqui096@gmail.com</a>
+                    <div><span class="ic">☎</span> 0312-2726591</div>
+                    <div><span class="ic">📍</span> Karachi, Pakistan</div>
+                    <a href="https://linkedin.com/in/mahnoor-siddiquia6792b264" target="_blank" rel="noopener"><span
+                            class="ic">in</span> linkedin.com/in/mahnoor-siddiquia6792b264</a>
+                    <a href="https://github.com/mahnoorsiddiqui09" target="_blank" rel="noopener"><span
+                            class="ic">⌥</span> github.com/mahnoorsiddiqui09</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Mahnoor Siddiqui. Built with HTML, CSS &amp; JS.</span>
+                <a href="#home" class="back-to-top">↑ back to top</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
